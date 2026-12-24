@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ali Hamza | Online Exam System</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #050d1e, #0b1e3d, #123d68);
+  color: white;
+  padding: 25px 15px;
+}
+
+.page {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* Creator Name */
+
+.creator {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #55d8ff;
+  text-shadow: 0 0 15px rgba(0,190,255,0.5);
+}
+
+/* Main Card */
+
+.container {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.16);
+  border-radius: 25px;
+  padding: 30px 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  backdrop-filter: blur(18px);
+}
+
+/* Logo */
+
+.logo {
+  width: 75px;
+  height: 75px;
+  margin: auto;
+  border-radius: 22px;
+  background: linear-gradient(135deg,#00d4ff,#0066ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  box-shadow: 0 10px 30px rgba(0,140,255,0.3);
+}
+
+.heading {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.heading h1 {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.heading p {
+  color: #b4c9e5;
+  font-size: 13px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.badge {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.badge span {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: rgba(0,190,255,0.12);
+  border: 1px solid rgba(0,190,255,0.3);
+  color: #66d9ff;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Form */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #e4efff;
+}
+
+input, select {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.17);
+  background: rgba(255,255,255,0.08);
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #a6bad5;
+}
+
+input:focus, select:focus {
+  border-color: #22c5ff;
+  box-shadow: 0 0 0 3px rgba(34,197,255,0.12);
+}
+
+select option {
+  background: #102b50;
+  color: white;
+}
+
+/* Start Button */
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 13px;
+  background: linear-gradient(135deg,#00d4ff,#0066ff);
+  color: white;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(0,110,255,0.3);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,110,255,0.5);
+}
+
+.footer {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  color: #a8bdd8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.footer strong {
+  color: #55d8ff;
+}
+
+@media(max-width:400px) {
+  .container {
+    padding: 25px 18px;
+  }
+
+  .heading h1 {
+    font-size: 21px;
+  }
+}
+</style>
+</head>
+<div class="creator-name">
+    Made by Ali Hamza
+</div>
+<body>
+
+<div class="page">
+
+  <div class="creator">
+    MADE BY ALI HAMZA
+  </div>
+
+  <div class="container">
+
+    <div class="logo">
+      🎓
+    </div>
+
+    <div class="heading">
+      <h1>ONLINE EXAM SYSTEM</h1>
+      <p>
+        Smart Learning • Digital Examination
+        <br>
+        Your Success Starts Here
+      </p>
+    </div>
+
+    <div class="badge">
+      <span>✦ PREMIUM STUDENT PORTAL ✦</span>
+    </div>
+
+    <div class="form-group">
+      <label>👤 Student Name</label>
+      <input
+        type="text"
+        id="studentName"
+        placeholder="Enter your full name"
+      >
+    </div>
+
+    <div class="form-group">
+      <label>📚 Select Your Class</label>
+      <select id="classSelect">
+        <option value="">Choose your class</option>
+        <option value="9">Class 9</option>
+        <option value="10">Class 10</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>📖 Select Your Subject</label>
+      <select id="subjectSelect">
+        <option value="">Choose your subject</option>
+        <option value="Physics">Physics</option>
+        <option value="Chemistry">Chemistry</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="Computer">Computer Science</option>
+        <option value="English">English</option>
+        <option value="Biology">Biology</option>
+      </select>
+    </div>
+
+    <button
+      id="startBtn"
+      onclick="startExam()"
+    >
+      START EXAMINATION →
+    </button>
+
+    <div class="footer">
+      Designed & Developed by
+      <strong>Ali Hamza</strong>
+      <br>
+      © 2026 Online Exam System
+      <br>
+      All Rights Reserved
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<div class="creator-name">
+    Made by Ali Hamza
+</div>
+</body>
+</html>
